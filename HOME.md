@@ -2,12 +2,4 @@ Welcome to Zaw's Documentation & Notes
 
 ## Basics
 - [Home](Home)
-- [Introduction to Language Name](Introduction-to-Language-Name)
-
-## Language Fundamentals
-- [Variables and Types](Language-Fundamentals/Variables-and-Types)
-- [Control Flow](Language-Fundamentals/Control-Flow)
-
-## Advanced Topics
-- [Asynchronous Programming](Advanced-Topics/Asynchronous-Programming)
-- [Design Patterns](Advanced-Topics/Design-Patterns)
+- [Creating-a-mdBook](Creating-a-Book-or-Documentation-with-mdBook)
