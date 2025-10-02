@@ -1,5 +1,3 @@
-## Zaw's Documentation & Notes
-
 - [Home](Home)
 - [Introduction to Language Name](Introduction-to-Language-Name)
 
