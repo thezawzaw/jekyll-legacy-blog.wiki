@@ -1,6 +1,4 @@
-# Welcome to the zawzaww.github.io wiki!
-
-## Documentation & Notes
+## Zaw's Documentation & Notes
 
 - [Home](Home)
 - [Introduction to Language Name](Introduction-to-Language-Name)
