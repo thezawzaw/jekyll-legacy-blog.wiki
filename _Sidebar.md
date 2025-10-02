@@ -1,7 +1,1 @@
-# Table of Contents
-
-## [Home](Home)
-
-## Basics
-- [Home](Home)
-- [Creating-a-mdBook](Creating-a-mdBook)
+[www.zawzaw.blog](https://www.zawzaw.blog)
