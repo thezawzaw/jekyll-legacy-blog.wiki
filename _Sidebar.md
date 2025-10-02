@@ -1,4 +1,4 @@
-# Documentation & Notes
+# Table of Contents
 
 ## [Home](Home)
 
