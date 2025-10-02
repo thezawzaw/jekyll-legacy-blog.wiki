@@ -1,10 +1,11 @@
+## Basics
 - [Home](Home)
 - [Introduction to Language Name](Introduction-to-Language-Name)
 
-### Language Fundamentals
+## Language Fundamentals
 - [Variables and Types](Language-Fundamentals/Variables-and-Types)
 - [Control Flow](Language-Fundamentals/Control-Flow)
 
-### Advanced Topics
+## Advanced Topics
 - [Asynchronous Programming](Advanced-Topics/Asynchronous-Programming)
 - [Design Patterns](Advanced-Topics/Design-Patterns)
